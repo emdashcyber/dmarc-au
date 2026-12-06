@@ -1,7 +1,151 @@
 {
   "schema_version": 5,
-  "latest": "snapshots/20261129T222656Z.json.gz",
+  "latest": "snapshots/20261206T223638Z.json.gz",
   "snapshots": [
+    {
+      "id": "20261206T223638Z",
+      "path": "snapshots/20261206T223638Z.json.gz",
+      "raw_archive": "raw/20261206T223638Z.jsonl.gz",
+      "generated_at": "2026-12-06T22:36:38Z",
+      "domain_count": 9731,
+      "summary": {
+        "domain_count": 9731,
+        "rank_status": {
+          "in_top_1m": 6840,
+          "outside_top_1m": 2891
+        },
+        "security_txt": {
+          "present": 714,
+          "absent": 6259,
+          "lookup_error": 1303,
+          "http_error": 1455,
+          "not_collected": 0
+        },
+        "security_txt_content_validity": {
+          "valid": 135,
+          "invalid": 158,
+          "not_assessable": 9438
+        },
+        "security_txt_freshness": {
+          "current": 136,
+          "expired": 28,
+          "unknown": 9567
+        },
+        "security_txt_tls_certificate": {
+          "valid": 6802,
+          "invalid": 49,
+          "not_observed": 2534,
+          "error": 346
+        },
+        "security_txt_headers": {
+          "alt-svc": 4250,
+          "server": 8172,
+          "content-security-policy": 2945,
+          "content-type": 8652,
+          "permissions-policy": 1097,
+          "content-length": 6265,
+          "x-content-type-options": 4525,
+          "x-frame-options": 4047,
+          "strict-transport-security": 4071,
+          "cross-origin-resource-policy": 587,
+          "referrer-policy": 2346,
+          "cross-origin-embedder-policy": 526,
+          "cross-origin-opener-policy": 1109,
+          "access-control-allow-origin": 595,
+          "access-control-expose-headers": 90,
+          "access-control-allow-headers": 113,
+          "access-control-allow-methods": 357,
+          "access-control-allow-credentials": 67,
+          "x-powered-by": 1032,
+          "content-encoding": 11
+        },
+        "security_txt_redirects_to_https": 6814,
+        "security_txt_https_responses": 6706,
+        "root_head_https_upgrade": {
+          "upgraded": 7893,
+          "not_upgraded": 1058,
+          "unknown": 780
+        },
+        "root_head_hsts_present": 4536,
+        "root_head_headers": {
+          "alt-svc": 4450,
+          "server": 8368,
+          "content-type": 8869,
+          "content-length": 5199,
+          "x-frame-options": 4957,
+          "strict-transport-security": 4536,
+          "content-security-policy": 3650,
+          "referrer-policy": 2791,
+          "x-content-type-options": 5154,
+          "permissions-policy": 1378,
+          "cross-origin-resource-policy": 751,
+          "cross-origin-embedder-policy": 671,
+          "cross-origin-opener-policy": 1288,
+          "access-control-allow-origin": 671,
+          "access-control-expose-headers": 133,
+          "access-control-allow-headers": 123,
+          "access-control-allow-methods": 383,
+          "x-powered-by": 1356,
+          "access-control-allow-credentials": 70,
+          "content-encoding": 21
+        },
+        "spf": {
+          "present_valid": 7396,
+          "present_invalid": 618,
+          "absent": 1455,
+          "lookup_error": 262
+        },
+        "dmarc": {
+          "present_valid": 7170,
+          "present_invalid": 72,
+          "absent": 2225,
+          "lookup_error": 264
+        },
+        "mx": {
+          "present_valid": 8244,
+          "present_invalid": 0,
+          "absent": 1280,
+          "lookup_error": 207
+        },
+        "mta_sts": {
+          "present_valid": 212,
+          "present_invalid": 1,
+          "absent": 9036,
+          "lookup_error": 482
+        },
+        "tls_reporting": {
+          "present_valid": 285,
+          "present_invalid": 0,
+          "absent": 9223,
+          "lookup_error": 223
+        },
+        "spf_qualifiers": {
+          "fail": 3331,
+          "softfail": 3890,
+          "neutral": 172,
+          "pass": 3
+        },
+        "dmarc_policies": {
+          "quarantine": 1646,
+          "reject": 2192,
+          "none": 3332
+        },
+        "dnssec": {
+          "secure": 278,
+          "unsigned": 9233,
+          "broken": 0,
+          "lookup_error": 220,
+          "unknown": 0
+        },
+        "mx_dnssec": {
+          "secure": 640,
+          "unsigned": 2,
+          "broken": 0,
+          "lookup_error": 2881,
+          "unknown": 13996
+        }
+      }
+    },
     {
       "id": "20261129T222656Z",
       "path": "snapshots/20261129T222656Z.json.gz",
